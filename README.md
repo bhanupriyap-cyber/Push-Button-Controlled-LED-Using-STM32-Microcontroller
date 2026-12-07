@@ -1,4 +1,4 @@
-Push Button Controlled LED Using STM32 Microcontroller
+ Push Button Controlled LED Using STM32 Microcontroller
 Aim
 To interface a push button and an LED with an STM32 microcontroller and control the LED based on the status of the push button.
 Apparatus Required
@@ -51,6 +51,7 @@ Circuit Connections
 
     Output
 
+<img width="756" height="696" alt="Screenshot 2026-12-07 180511" src="https://github.com/user-attachments/assets/602804b7-7a46-4f00-a4cd-b7c7fa2be1c4" />
 
 
     Result
